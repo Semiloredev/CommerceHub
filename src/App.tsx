@@ -64,7 +64,7 @@ const salesData = [
 const initialOrders = [
   {
     id: '#ORD-1042',
-    customer: 'Olivia Martin',
+    customer: 'Oroge Simi',
     product: 'Wireless Headphones',
     date: 'Oct 22, 2026',
     amount: '$129.00',
@@ -72,7 +72,7 @@ const initialOrders = [
   },
   {
     id: '#ORD-1041',
-    customer: 'Jackson Lee',
+    customer: 'Semilore Banjo',
     product: 'Smart Watch Pro',
     date: 'Oct 22, 2026',
     amount: '$249.00',
@@ -80,7 +80,7 @@ const initialOrders = [
   },
   {
     id: '#ORD-1040',
-    customer: 'Isabella Chen',
+    customer: 'Anifowose Peter',
     product: 'Minimal Backpack',
     date: 'Oct 21, 2026',
     amount: '$89.00',
@@ -88,7 +88,7 @@ const initialOrders = [
   },
   {
     id: '#ORD-1039',
-    customer: 'William Kim',
+    customer: 'Lolade Adeyemi',
     product: 'Running Sneakers',
     date: 'Oct 21, 2026',
     amount: '$115.00',
@@ -96,7 +96,7 @@ const initialOrders = [
   },
   {
     id: '#ORD-1038',
-    customer: 'Sophia Patel',
+    customer: 'Tosin Adebayo',
     product: 'Mechanical Keyboard',
     date: 'Oct 20, 2026',
     amount: '$159.00',

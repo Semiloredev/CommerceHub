@@ -7,18 +7,18 @@ type Order = { id: string; customer: string; product: string; date: string; amou
 type Customer = { id: number; name: string; email: string; orders: number; spent: number; joined: string }
 type Product = { id: number; name: string; category: string; price: number; stock: number }
 const starterOrders: Order[] = [
- { id:'ORD-1042', customer:'Olivia Martin', product:'Wireless Headphones', date:'Oct 22, 2026', amount:129, status:'Delivered' },
- { id:'ORD-1041', customer:'Jackson Lee', product:'Smart Watch Pro', date:'Oct 22, 2026', amount:249, status:'Processing' },
- { id:'ORD-1040', customer:'Isabella Chen', product:'Minimal Backpack', date:'Oct 21, 2026', amount:89, status:'Pending' },
- { id:'ORD-1039', customer:'William Kim', product:'Running Sneakers', date:'Oct 21, 2026', amount:115, status:'Shipped' },
- { id:'ORD-1038', customer:'Sophia Patel', product:'Mechanical Keyboard', date:'Oct 20, 2026', amount:159, status:'Cancelled' },
+ { id:'ORD-1042', customer:'Oroge Simi', product:'Wireless Headphones', date:'Oct 22, 2026', amount:129, status:'Delivered' },
+ { id:'ORD-1041', customer:'Semilore Banjo', product:'Smart Watch Pro', date:'Oct 22, 2026', amount:249, status:'Processing' },
+ { id:'ORD-1040', customer:'Anifowose Peter', product:'Minimal Backpack', date:'Oct 21, 2026', amount:89, status:'Pending' },
+ { id:'ORD-1039', customer:'Lolade Adeyemi', product:'Running Sneakers', date:'Oct 21, 2026', amount:115, status:'Shipped' },
+ { id:'ORD-1038', customer:'Tosin Adebayo', product:'Mechanical Keyboard', date:'Oct 20, 2026', amount:159, status:'Cancelled' },
 ]
 const starterCustomers: Customer[] = [
- {id:1,name:'Olivia Martin',email:'olivia.martin@example.com',orders:8,spent:1024,joined:'Sep 12, 2026'},
- {id:2,name:'Jackson Lee',email:'jackson.lee@example.com',orders:5,spent:745,joined:'Sep 18, 2026'},
- {id:3,name:'Isabella Chen',email:'isabella.chen@example.com',orders:4,spent:562,joined:'Sep 24, 2026'},
- {id:4,name:'William Kim',email:'william.kim@example.com',orders:3,spent:347,joined:'Oct 02, 2026'},
- {id:5,name:'Sophia Patel',email:'sophia.patel@example.com',orders:6,spent:918,joined:'Oct 08, 2026'},
+ {id:1,name:'Oroge Simi',email:'oroge.simi@example.com',orders:8,spent:1024,joined:'Sep 12, 2026'},
+ {id:2,name:'Semilore Banjo',email:'semilore.banjo@example.com',orders:5,spent:745,joined:'Sep 18, 2026'},
+ {id:3,name:'Anifowose Peter',email:'anifowose.peter@example.com',orders:4,spent:562,joined:'Sep 24, 2026'},
+ {id:4,name:'Lolade Adeyemi',email:'lolade.adeyemi@example.com',orders:3,spent:347,joined:'Oct 02, 2026'},
+ {id:5,name:'Tosin Adebayo',email:'tosin.adebayo@example.com',orders:6,spent:918,joined:'Oct 08, 2026'},
 ]
 const money = (n:number) => n.toLocaleString('en-US',{style:'currency',currency:'USD'})
 function readSaved<T>(key:string, fallback:T):T { try { const value=localStorage.getItem(key); return value ? JSON.parse(value) as T : fallback } catch { return fallback } }
